@@ -39,7 +39,7 @@ npx skills add fabriciorostand/skills --skill archmaker -g --agent claude-code
 
 ### Sem o instalador
 
-O `npx skills` pede Node.js 22.20 ou mais novo. Se preferir não usá-lo, copie a pasta `archmaker` para `.claude/skills/` no projeto ou para `~/.claude/skills/` na instalação global.
+Se preferir não usar o `npx skills`, copie a pasta `archmaker` para `.claude/skills/` no projeto ou para `~/.claude/skills/` na instalação global.
 
 ## Requisitos
 
